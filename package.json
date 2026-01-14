@@ -38,7 +38,6 @@
     "build:win": "node build-binary.js win-x64"
   },
   "dependencies": {
-    "adbkit": "^2.11.1",
     "adbkit-logcat": "^1.1.0",
     "adbkit-monkey": "~1.0.1",
     "bluebird": "~2.9.24",
