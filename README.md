@@ -117,4 +117,3 @@ Apache-2.0 (继承自原项目)
 ## 致谢
 
 - [OpenSTF/adbkit](https://github.com/openstf/adbkit) - 原始项目
-- [@yao-pkg/pkg](https://github.com/yao-pkg/pkg) - Node.js 打包工具
